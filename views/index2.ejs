@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bits</title>
+    <link rel="stylesheet" href="/style2.css">
+</head>
+<body>
+    <h2 class="title">Trend Bits</h2>
+    <% for(bit of bits) {%>
+        <div class="profile">
+         <!-- <div class="dp-container"> -->
+            <img src=<%=bit.dp%> class="dp-container">
+         <!-- </div> -->
+          <h3 class="un"> @<%= bit.username %>  </h3>
+            <h4 class="cnt"><%= bit.content %>  </h4>
+            
+            <br>
+            <a href="http://localhost:8080/bits/<%=bit.id%>/edit">Edit Post</a>
+        </div>
+        <br>
+        <br>
+
+    <% } %>
+    <a href="http://localhost:8080/bits/new">Create New Post</a>
+
+</body>
+</html>
